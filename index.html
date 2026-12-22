@@ -3,34 +3,336 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kapp Apps Brasil</title>
-<meta name="description" content="Aplicativos feitos para quem trabalha na rua.">
+<title>Kapp - Calculadora de Corridas</title>
+<meta name="description" content="Saiba em 1 segundo se a corrida vale a pena e controle o seu negócio de transporte por aplicativo: termômetro de preços, áreas de preferência, odômetro, revisões e lucro real.">
+<meta property="og:title" content="Kapp - Calculadora de Corridas">
+<meta property="og:description" content="O copiloto do empresário do transporte por aplicativo.">
 <link rel="icon" href="assets/icone.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/landing.css">
 </head>
 <body>
-<header class="top"><div class="wrap">
-<a href=""><img src="assets/logo-kapp.png" alt="Kapp"></a>
-<nav><a href="">Início</a><a href="corridas/">Kapp Corridas</a><a href="corridas/privacidade/">Privacidade</a></nav>
+
+<header class="nav"><div class="wrap">
+ <a href="./"><img src="assets/logo-kapp.png" alt="Kapp"></a>
+ <nav class="links"><a href="#negocio">Seu negócio</a><a href="#recursos">Recursos</a><a href="#duvidas">Dúvidas</a><a class="cta js-testar" href="#testar">Quero testar</a></nav>
 </div></header>
-<main class="wrap">
-<section class="hero">
-<div class="tag">Kapp Apps Brasil</div>
-<h1>Aplicativos feitos por quem trabalha na rua, para quem trabalha na rua.</h1>
-<p>Ferramentas simples, que funcionam no celular e guardam seus dados com você.</p>
-</section>
-<h2 class="sec">Nossos apps</h2>
-<div class="card"><a class="app" href="corridas/">
-<img src="assets/icone.svg" alt="">
-<div><h2>Kapp Corridas</h2><p>Copiloto para motoristas de aplicativo: avalia cada oferta de corrida na hora e organiza seus ganhos e gastos.</p></div>
-</a></div>
-<div class="note">Novos aplicativos vão aparecer aqui.</div>
-</main>
+
+<!-- HERO -->
+<section class="hero"><div class="wrap">
+ <div>
+  <span class="pill"><b>●</b> Para empresários do transporte por aplicativo</span>
+  <h1>Saiba em <em>1 segundo</em> se a corrida vale a pena.</h1>
+  <p class="lead">A oferta chega, o tempo corre e a conta não fecha de cabeça. O Kapp lê a corrida na sua tela e mostra na hora: <b>R$/km, R$/hora, nota do passageiro</b> e um aviso claro: <b class="cg">ACEITAR</b>, <b class="ca">ANALISAR</b> ou <b class="cr">RECUSAR</b>. E depois cuida dos números do seu negócio.</p>
+  <div class="btns"><a class="btn js-testar" href="#testar">Quero testar grátis →</a><a class="btn ghost" href="#negocio">Por que controlar faz diferença</a></div>
+  <div class="trust"><span>Funciona com os principais apps de transporte</span><span>Celular e tablet</span><span>Seus dados ficam no aparelho</span></div>
+ </div>
+ <div>
+  <img class="hero-photo" src="assets/fotos/close.webp" alt="Celular no suporte do carro mostrando o card do Kapp sobre a navegação">
+ </div>
+</div></section>
+
+<!-- ROTINA -->
+<section class="tight"><div class="wrap">
+ <div class="scene">
+  <img class="scene-photo" src="assets/fotos/painel.webp" alt="Motorista no trânsito com o Kapp mostrando o card no celular">
+  <div class="cap">Você tem <span>15 segundos</span> para decidir.<br>O Kapp faz a conta por você.</div>
+ </div>
+ <div class="stats">
+  <div class="stat"><b>R$/km</b><p>Quanto a corrida paga por quilômetro, contando a busca até o passageiro.</p></div>
+  <div class="stat"><b>R$/hora</b><p>Quanto você ganha pelo tempo inteiro: buscar + levar.</p></div>
+  <div class="stat"><b>Nota</b><p>Avaliação e número de corridas do passageiro, para evitar dor de cabeça.</p></div>
+ </div>
+</div></section>
+
+<!-- NEGÓCIO -->
+<section id="negocio"><div class="wrap">
+ <div class="center"><div class="kicker">Você é dono de um negócio</div><h2>Lucro ou empate? A diferença está no controle.</h2>
+ <p class="sub">Você investe no carro, paga combustível, manutenção, seguro e o seu tempo. Isso é uma empresa. E toda empresa que dá lucro tem uma coisa em comum: o dono sabe exatamente quanto entra, quanto sai e onde está o dinheiro.</p></div>
+ <img class="photo" style="object-position:30% 50%" src="assets/fotos/motorista.webp" alt="Motorista de aplicativo trabalhando com o celular no suporte">
+ <div class="boss">
+  <div><b>Escolhe melhor</b><p>Aceita as corridas que pagam o que o carro custa, e não qualquer uma.</p></div>
+  <div><b>Roda menos à toa</b><p>Volta para as regiões de mais movimento e corta km vazio.</p></div>
+  <div><b>Cuida do patrimônio</b><p>Revisões em dia: o carro dura mais e não para no meio da semana.</p></div>
+  <div><b>Conhece o lucro real</b><p>Não confunde faturamento com dinheiro no bolso.</p></div>
+ </div>
+
+<div class="center" style="margin-top:70px"><div class="kicker">Faça a sua conta</div><h2>Quanto vale um negócio bem controlado?</h2>
+ <p class="sub">Pequenas melhorias, repetidas todo dia, viram muito dinheiro no fim do mês. Ajuste os números para a sua realidade e veja.</p></div>
+ <img class="photo" style="object-position:60% 40%" src="assets/fotos/empresaria.webp" alt="Motorista conferindo o lucro do dia no celular">
+ <div class="calc">
+  <div class="inputs">
+   <label>Km que você roda por dia <output id="o_km">200 km</output><input type="range" id="i_km" min="80" max="400" step="10" value="200"></label>
+   <label>Dias trabalhados no mês <output id="o_dias">22 dias</output><input type="range" id="i_dias" min="10" max="30" step="1" value="22"></label>
+   <label>A mais por km, escolhendo melhor as corridas <output id="o_rs">R$ 0,20</output><input type="range" id="i_rs" min="0" max="0.6" step="0.05" value="0.2"></label>
+   <label>Km vazios a menos por dia, voltando às áreas certas <output id="o_vz">15 km</output><input type="range" id="i_vz" min="0" max="60" step="5" value="15"></label>
+   <label>Custo do carro por km (combustível, manutenção, desgaste) <output id="o_ck">R$ 0,80</output><input type="range" id="i_ck" min="0.4" max="1.5" step="0.05" value="0.8"></label>
+  </div>
+  <div class="result">
+   <div class="lbl">A mais no seu bolso</div>
+   <div class="res-big"><span id="r_mes">R$ 1.144</span><small>por mês</small></div>
+   <div class="res-year">ou <b id="r_ano">R$ 13.728</b> por ano</div>
+   <div class="lbl" style="margin-top:18px">Acumulado ao longo do ano</div><div class="chart" id="chart" aria-hidden="true" style="margin-top:8px"></div>
+   <div class="axis2"><span>1º mês</span><span>6º mês</span><span>12º mês</span></div>
+   <div class="split2"><div><i style="background:#3df58a"></i>Corridas melhores <b id="r_a">R$ 880</b></div><div><i style="background:#4cc9f0"></i>Menos km vazio <b id="r_b">R$ 264</b></div></div>
+  </div>
+ </div>
+ <p class="disc">Simulador de exemplo: mostra a conta com os números que você escolher. Não é promessa de ganho; o resultado depende da sua cidade, do seu carro e das suas escolhas.</p>
+</div></section>
+
+<!-- CARD -->
+<section class="tight"><div class="wrap">
+ <div class="center"><div class="kicker">A calculadora de corridas</div><h2>Um semáforo para cada corrida</h2><p class="sub">Você define o que é uma boa corrida. O Kapp pinta cada número com a sua regra e, sempre que pede para analisar ou recusar, mostra o motivo.</p></div>
+ <div class="semaforo">
+  <div class="sem">
+   <div class="kcard"><div class="top"><span class="tag">Uber X</span><span class="tot">9,5 km · 19 min</span><span class="ver g">ACEITAR</span></div>
+    <div class="sq"><div class="g1"><b>2,15</b><small>R$/KM</small></div><div class="g1"><b>64,2</b><small>R$/H</small></div><div class="g1"><b>4,93</b><small>NOTA</small></div></div>
+    <div class="kline">📍 JARDIM AMÉRICA</div></div>
+   <h3 class="cg">Aceitar</h3><p>Paga bem, perto de você, passageiro bem avaliado.</p>
+  </div>
+  <div class="sem">
+   <div class="kcard"><div class="top"><span class="tag n99">99 Pop</span><span class="tot">14,2 km · 31 min</span><span class="ver a">ANALISAR</span></div>
+    <div class="sq"><div class="a1"><b>1,62</b><small>R$/KM</small></div><div class="g1"><b>44,5</b><small>R$/H</small></div><div class="g1"><b>4,88</b><small>NOTA</small></div></div>
+    <div class="alert a">BUSCA LONGE 4,8 km</div></div>
+   <h3 class="ca">Analisar</h3><p>Dá para pegar, mas tem um ponto de atenção. O motivo aparece no card.</p>
+  </div>
+  <div class="sem">
+   <div class="kcard"><div class="top"><span class="tag">Uber X</span><span class="tot">22,0 km · 48 min</span><span class="ver r">RECUSAR</span></div>
+    <div class="sq"><div class="r1"><b>0,98</b><small>R$/KM</small></div><div class="r1"><b>26,9</b><small>R$/H</small></div><div class="a1"><b>4,61</b><small>NOTA</small></div></div>
+    <div class="alert r">DESTINO EM ÁREA RESTRITA</div></div>
+   <h3 class="cr">Recusar</h3><p>Paga pouco ou vai para onde você não quer ir.</p>
+  </div>
+ </div>
+</div></section>
+
+<!-- TELA INICIAL -->
+<section class="tight"><div class="wrap">
+ <div class="row2 rev">
+  <div>
+   <div class="kicker">Tudo num lugar só</div>
+   <h2>Seu escritório cabe no bolso.</h2>
+   <p class="sub">Um toque liga o Kapp. Na mesma tela você vê o faturamento do dia, os km rodados, como o mercado está pagando e chega a todas as ferramentas do seu negócio.</p>
+   <ul class="checks">
+    <li>Liga e desliga com um botão</li>
+    <li>Faturamento de cada app e km do dia sempre à vista</li>
+    <li>Régua do mercado no topo: quem está pagando mais agora</li>
+   </ul>
+  </div>
+  <figure class="shot tall"><img src="assets/prints/inicio.webp" alt="Tela inicial do Kapp"><figcaption>Tela real do Kapp</figcaption></figure>
+ </div>
+</div></section>
+
+<!-- RECURSOS EXCLUSIVOS -->
+<section id="recursos"><div class="wrap">
+ <div class="center" style="margin-bottom:60px"><div class="kicker">Além da calculadora</div><h2>Recursos que você não encontra por aí</h2><p class="sub">Calcular a corrida é o começo. O que faz um negócio dar lucro é usar a informação a seu favor, todos os dias.</p></div>
+
+ <!-- termômetro -->
+ <div class="row2">
+  <div>
+   <div class="kicker">Termômetro de preços <span class="excl">EXCLUSIVO</span></div>
+   <h2>Não deixe dinheiro na mesa quando o mercado esquenta.</h2>
+   <p class="sub">Ter um valor mínimo por km é bom. Mas o mercado muda o dia inteiro: na chuva, no horário de pico, na saída de um show, as ofertas sobem. Se você continua aceitando pelo mínimo de sempre, está trabalhando barato justamente na hora em que poderia ganhar mais.</p>
+   <p class="quote">O Termômetro acompanha as ofertas que chegam para você e mostra como o mercado está agora. Com ele, a régua do R$/km sobe e desce junto com o momento.</p>
+   <ul class="checks">
+    <li>Mercado aquecido: o Kapp fica mais exigente e você pega as melhores tarifas</li>
+    <li>Mercado parado: você sabe que está ruim para todos e não fica esperando à toa</li>
+    <li>Uma bolinha no card mostra se a oferta está acima ou abaixo do mercado</li>
+   </ul>
+  </div>
+  <figure class="shot"><img src="assets/prints/termometro.webp" alt="Termômetro de preços no Kapp"><figcaption>Tela real do Kapp: quanto cada app está pagando agora</figcaption></figure>
+ </div>
+
+ <!-- áreas -->
+ <div class="row2 rev">
+  <div>
+   <div class="kicker">Áreas de preferência <span class="excl">EXCLUSIVO</span></div>
+   <h2>Termine cada corrida perto da próxima.</h2>
+   <p class="sub">O lucro não está só no valor da corrida, está também no lugar onde ela termina. Uma corrida boa que te deixa num bairro parado pode custar 20 minutos e alguns km vazios até a próxima chamada.</p>
+   <ul class="checks">
+    <li>Marque no mapa as regiões com mais movimento, aeroporto, rodoviária, centros comerciais</li>
+    <li>O card avisa quando o destino sai das suas áreas: você decide com a informação na mão</li>
+    <li>Menos km rodando vazio, buscas mais curtas, mais corridas por hora</li>
+    <li>Áreas restritas: marque os lugares onde você não quer ir, por segurança ou por experiência</li>
+    <li>No fim do turno, use para pegar corridas que te levam para perto de casa</li>
+   </ul>
+  </div>
+  <figure class="shot pair"><img src="assets/prints/areas-mapa.webp" alt="Área de preferência marcada com círculos no mapa"><img src="assets/prints/areas-restritas.webp" alt="Áreas restritas no Kapp"><figcaption>Telas reais do Kapp: área marcada com círculos no mapa e áreas restritas</figcaption></figure>
+ </div>
+
+ <!-- histórico -->
+ <div class="row2">
+  <div>
+   <div class="kicker">Histórico inteligente <span class="excl">EXCLUSIVO</span></div>
+   <h2>Todas as ofertas guardadas. As aceitas, marcadas sozinhas.</h2>
+   <p class="sub">O Kapp guarda cada oferta que chega, com valor, km, tempo, nota e endereços. E faz o que nenhum outro faz: percebe sozinho quais corridas você aceitou e marca no histórico. Sem botão, sem anotar nada.</p>
+   <ul class="checks">
+    <li>Compare o que chegou com o que você pegou</li>
+    <li>Veja as médias das corridas aceitas no dia</li>
+    <li>Endereços com um toque para abrir no mapa</li>
+   </ul>
+  </div>
+  <figure class="shot"><img src="assets/prints/historico.webp" alt="Histórico de ofertas no Kapp"><figcaption>Tela real do Kapp: a corrida marcada como ACEITA sozinha (endereços borrados)</figcaption></figure>
+ </div>
+
+ <!-- odômetro -->
+ <div class="row2 rev">
+  <div>
+   <div class="kicker">Odômetro de deslocamentos</div>
+   <h2>Seus km e horas do dia, contados sozinhos.</h2>
+   <p class="sub">Esqueça anotar o painel no começo e no fim do dia. O Kapp usa o GPS para contar os km e as horas rodadas em cada deslocamento e já leva tudo para as suas contas.</p>
+   <ul class="checks">
+    <li>Liga quando você começa a andar, para quando você para</li>
+    <li>Separa o que é trabalho do que é uso pessoal</li>
+    <li>Base para o custo real por km e para as revisões</li>
+   </ul>
+  </div>
+  <figure class="shot"><img src="assets/prints/odometro.webp" alt="Odômetro de deslocamentos no Kapp"><figcaption>Tela real do Kapp: os deslocamentos do dia, contados sozinhos</figcaption></figure>
+ </div>
+
+ <!-- revisões -->
+ <div class="row2">
+  <div>
+   <div class="kicker">Revisões e trocas automáticas</div>
+   <h2>O carro é o seu patrimônio. O Kapp cuida dele com você.</h2>
+   <p class="sub">Óleo vencido, pneu no limite, correia esquecida: é assim que um carro de trabalho para na oficina por dias e o lucro do mês vai embora. O Kapp acompanha os km do carro e avisa antes da hora de trocar.</p>
+   <ul class="checks">
+    <li>Óleo, filtros, pneus, freios, correia e o que mais você quiser</li>
+    <li>Contagem automática pelos km que você roda</li>
+    <li>Aviso no celular quando a troca está chegando</li>
+   </ul>
+  </div>
+  <figure class="shot"><img src="assets/prints/revisoes.webp" alt="Revisões e trocas no Kapp"><figcaption>Tela real do Kapp: cada item com quanto falta para a troca</figcaption></figure>
+ </div>
+
+ <img class="photo" style="object-position:55% 50%;margin:-40px 0 90px" src="assets/fotos/oficina.webp" alt="Mecânico conferindo o óleo do carro de um motorista de aplicativo">
+ <!-- resultados -->
+ <div class="row2 rev">
+  <div>
+   <div class="kicker">Resultados do negócio</div>
+   <h2>Faturamento não é lucro. Aqui você vê os dois.</h2>
+   <p class="sub">O faturamento dos apps é lançado sozinho no seu diário de bordo. Os Resultados mostram o bruto e, com um toque, descontam os gastos do dia a dia e os custos do negócio: combustível, manutenção, seguro, IPVA, parcela, a desvalorização do carro. O que sobra é o seu lucro real.</p>
+   <ul class="checks">
+    <li>Hoje, semana, mês ou o período que quiser</li>
+    <li>Custo real por km com o que você abasteceu</li>
+    <li>Projeção do mês com base no seu ritmo</li>
+    <li>Ganho por hora: descubra os horários que mais pagam</li>
+    <li>Extrato completo para conferir tudo</li>
+   </ul>
+  </div>
+  <figure class="shot pair"><img src="assets/prints/desempenho.webp" alt="Gráfico de desempenho do Kapp"><img src="assets/prints/extrato.webp" alt="Extrato do período no Kapp"><figcaption>Tela real do Kapp: desempenho por dia e extrato com saldo acumulado</figcaption></figure>
+ </div>
+
+ <!-- tablet -->
+ <div class="row2">
+  <div>
+   <div class="kicker">Celular e tablet</div>
+   <h2>Dois apps na tela? Dois cards ao mesmo tempo.</h2>
+   <p class="sub">Trabalha com tablet e tela dividida? O Kapp lê cada lado separadamente e mostra um card em cima de cada app. Você compara as duas ofertas de uma vez só.</p>
+  </div>
+  <div class="vis" style="padding:18px">
+   <div class="tablet">
+    <div class="half">
+     <div class="kcard"><div class="top"><span class="tag">Uber X</span><span class="tot">9,5 km</span><span class="ver g">ACEITAR</span></div><div class="sq"><div class="g1"><b>2,15</b><small>R$/KM</small></div><div class="g1"><b>64,2</b><small>R$/H</small></div><div class="g1"><b>4,93</b><small>NOTA</small></div></div></div>
+     <div class="appn">App de transporte 1<b>R$ 20,43</b></div>
+    </div>
+    <div class="half b">
+     <div class="kcard"><div class="top"><span class="tag n99">99 Pop</span><span class="tot">12,1 km</span><span class="ver r">RECUSAR</span></div><div class="sq"><div class="r1"><b>1,10</b><small>R$/KM</small></div><div class="a1"><b>29,6</b><small>R$/H</small></div><div class="g1"><b>4,90</b><small>NOTA</small></div></div></div>
+     <div class="appn">App de transporte 2<b>R$ 13,30</b></div>
+    </div>
+   </div>
+  </div>
+ </div>
+
+ <!-- corrida particular -->
+ <div class="row2 rev">
+  <div>
+   <div class="kicker">Corrida particular + Pix</div>
+   <h2>Seus clientes fixos, com preço justo e pagamento na hora.</h2>
+   <p class="sub">Passageiro pediu uma corrida por fora? Digite o destino, ou fale no microfone, e o Kapp calcula a distância, o tempo e o valor pelo seu preço por km. Manda o orçamento no WhatsApp, agenda com lembrete e, no fim, mostra o QR Code Pix com o valor certinho.</p>
+   <ul class="checks">
+    <li>Valor calculado na hora, ida e volta incluída</li>
+    <li>Orçamento pronto para enviar no WhatsApp</li>
+    <li>Agendamento com lembrete</li>
+    <li>QR Code Pix: o dinheiro cai direto na sua conta</li>
+    <li>A corrida entra sozinha no seu faturamento</li>
+   </ul>
+  </div>
+  <figure class="shot pair"><img src="assets/prints/particular.webp" alt="Calcular valor da corrida particular"><img src="assets/prints/pix.webp" alt="QR Code Pix no Kapp"><figcaption>Telas reais do Kapp (dados pessoais ocultados)</figcaption></figure>
+ </div>
+
+ <!-- mais -->
+ <div class="center" style="margin-bottom:30px"><div class="kicker">E tem mais</div><h2>Pensado para o dia a dia de quem roda</h2></div>
+ <div class="feat">
+  <div class="f"><div class="ic">🔊</div><h3>Aviso por voz</h3><p>O Kapp fala o resultado da corrida. Você não precisa tirar os olhos da rua.</p></div>
+  <div class="f"><div class="ic">📒</div><h3>Diário de bordo automático</h3><p>O faturamento do dia de cada app é lido da tela e lançado sozinho. Gorjeta e abastecimento em segundos.</p></div>
+  <div class="f"><div class="ic">📊</div><h3>Planilhas</h3><p>Exporte deslocamentos e resultados para conferir no computador ou mostrar ao contador.</p></div>
+  <div class="f"><div class="ic">🛑</div><h3>Alertas que importam</h3><p>Paradas no caminho, passageiro novo, busca longe, destino fora da sua área: tudo aparece no card.</p></div>
+  <div class="f"><div class="ic">🎨</div><h3>Do seu jeito</h3><p>Temas claro e escuro, card na horizontal ou em pé, do tamanho que você preferir.</p></div>
+  <div class="f"><div class="ic">💾</div><h3>Backup dos seus dados</h3><p>Salve tudo num arquivo no celular ou no Google Drive e leve para um aparelho novo.</p></div>
+ </div>
+</div></section>
+
+<!-- SEGURANÇA -->
+<section class="tight"><div class="wrap">
+ <div class="safe">
+  <div class="shield">🛡️</div>
+  <div>
+   <h2>Você no controle. Sempre.</h2>
+   <p><b>O Kapp nunca aceita nem recusa corridas sozinho.</b> Ele só lê a tela e mostra informações. Quem decide é você, o que protege a sua conta nos apps de transporte.</p>
+   <p>Histórico, finanças, quilometragem e chave Pix ficam guardados <b>no seu celular</b>. Sem propaganda e sem rastreadores. <a href="corridas/privacidade/">Leia a política de privacidade</a>.</p>
+  </div>
+ </div>
+</div></section>
+
+<!-- DÚVIDAS -->
+<section id="duvidas" class="tight"><div class="wrap narrow">
+ <div class="center"><div class="kicker">Dúvidas</div><h2>Perguntas frequentes</h2></div>
+ <details><summary>Funciona com quais apps?</summary><p>Com os principais apps de transporte usados no Brasil. Você escolhe quais quer monitorar nas configurações.</p></details>
+ <details><summary>Posso ter minha conta bloqueada?</summary><p>O Kapp não toca na tela, não aceita e não recusa nada. Ele apenas lê o que já aparece para você e faz as contas. Todas as decisões continuam sendo suas.</p></details>
+ <details><summary>Preciso anotar alguma coisa durante o dia?</summary><p>Quase nada. As ofertas, as corridas aceitas, o faturamento dos apps e os km são registrados sozinhos. Você só lança o que o app não tem como ver, como um abastecimento.</p></details>
+ <details><summary>Gasta muita bateria ou internet?</summary><p>A leitura é feita no próprio celular, sem enviar as telas para a internet. O consumo é pequeno e o app foi ajustado para trabalhar leve durante o turno.</p></details>
+ <details><summary>Funciona no tablet?</summary><p>Sim. Com a tela dividida, o Kapp lê cada app no seu lado e mostra um card para cada um.</p></details>
+ <details><summary>Quanto custa?</summary><p>O Kapp está em fase de testes e, por enquanto, os testadores usam de graça. Quando for lançado, terá 7 dias grátis para experimentar tudo antes de assinar.</p></details>
+ <details><summary>Preciso de um celular específico?</summary><p>Funciona em aparelhos Android 8 ou mais novos. Para a leitura mais completa das ofertas, o ideal é Android 11 ou superior.</p></details>
+</div></section>
+
+<!-- CTA -->
+<section id="testar" class="tight"><div class="wrap">
+ <div class="final">
+  <div class="kicker">Fase de testes</div>
+  <h2>Comece a administrar o seu negócio como empresário.</h2>
+  <p class="sub">Estamos selecionando motoristas para testar o Kapp de graça e ajudar a deixar o app ainda melhor.</p>
+  <a class="btn js-testar" href="mailto:kapp.apps.brasil@gmail.com?subject=Quero%20testar%20o%20Kapp">Quero testar grátis →</a>
+  <small class="note">Para Android, pela Google Play.</small>
+ </div>
+</div></section>
+
 <footer><div class="wrap">
-© 2026 Kapp Apps Brasil · Contato: <a href="mailto:kapp.apps.brasil@gmail.com">kapp.apps.brasil@gmail.com</a>
+ <span>© 2026 Kapp Apps Brasil · Kapp - Calculadora de Corridas</span>
+ <span><a href="corridas/privacidade/">Política de privacidade</a> · <a href="mailto:kapp.apps.brasil@gmail.com">kapp.apps.brasil@gmail.com</a></span>
 </div></footer>
+<script>
+/* Endereço do botão "Quero testar": troque aqui pelo link do Grupo do Google (e depois pelo da loja). */
+var LINK_TESTAR = "";
+if (LINK_TESTAR) document.querySelectorAll(".js-testar").forEach(function(a){ a.href = LINK_TESTAR; a.target = "_blank"; a.rel = "noopener"; });
+</script>
+<script>
+(function(){
+ function $(id){return document.getElementById(id)}
+ function brl(v){return "R$ "+Math.round(v).toLocaleString("pt-BR")}
+ function brl2(v){return "R$ "+v.toFixed(2).replace(".",",")}
+ var ch=$("chart");for(var i=0;i<12;i++){var d=document.createElement("i");ch.appendChild(d)}
+ function calc(){
+  var km=+$("i_km").value,dias=+$("i_dias").value,rs=+$("i_rs").value,vz=+$("i_vz").value,ck=+$("i_ck").value;
+  $("o_km").textContent=km+" km";$("o_dias").textContent=dias+" dias";$("o_rs").textContent=brl2(rs);$("o_vz").textContent=vz+" km";$("o_ck").textContent=brl2(ck);
+  var a=km*rs*dias,b=vz*ck*dias,m=a+b;
+  $("r_mes").textContent=brl(m);$("r_ano").textContent=brl(m*12);$("r_a").textContent=brl(a);$("r_b").textContent=brl(b);
+  var bars=ch.children;for(var i=0;i<12;i++){bars[i].style.height=(8+92*(i+1)/12)+"%";bars[i].title=brl(m*(i+1))}
+ }
+ ["i_km","i_dias","i_rs","i_vz","i_ck"].forEach(function(id){$(id).addEventListener("input",calc)});calc();
+})();
+</script>
 </body>
 </html>
