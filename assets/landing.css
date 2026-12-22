@@ -261,3 +261,16 @@ small.note{display:block;color:#7d8c83;font-size:13px;margin-top:14px}
 .scene .cap{background:none;text-shadow:0 2px 14px #000,0 0 4px #000}
 .photo{display:block;width:100%;aspect-ratio:21/9;object-fit:cover;border-radius:24px;border:1px solid var(--line);margin:0 0 26px;box-shadow:0 30px 70px rgba(0,0,0,.45)}
 @media (max-width:640px){.photo{aspect-ratio:4/3}.scene-photo{aspect-ratio:4/3;object-position:72% 50%}.hero-photo{aspect-ratio:4/4.6}}
+/* proteção para celulares pequenos e letra aumentada */
+html,body{max-width:100%;overflow-x:hidden}
+@supports (overflow:clip){html,body{overflow-x:clip}}
+.nav .wrap{gap:12px}
+.nav .links{white-space:nowrap}
+.pill{white-space:normal;max-width:100%}
+.trust{flex-wrap:wrap}
+.sq>div{min-width:0}
+h1,h2,h3,p,li{overflow-wrap:anywhere}
+.logo-txt{font:700 26px 'Space Grotesk',sans-serif;color:#fff;font-style:italic;letter-spacing:-.5px;text-decoration:none}
+.logo-txt i{color:var(--green);font-style:italic}
+@media (max-width:420px){.nav .links a.cta{padding:8px 12px;font-size:14px;margin-left:0}}
+footer a,footer span{overflow-wrap:anywhere}
