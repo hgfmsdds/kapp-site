@@ -27,7 +27,10 @@
 .t-step .btn.off{background:transparent;color:var(--text2);border:1.5px dashed var(--line);box-shadow:none;pointer-events:none}
 .t-warn{border:1px solid rgba(255,181,71,.45);background:rgba(255,181,71,.08);border-radius:14px;padding:10px 14px;color:#ffd79a;font-size:15px;margin:0 0 12px}
 .t-help{max-width:680px;margin-top:26px}
-.t-shot{display:block;width:100%;max-width:360px;height:auto;border-radius:16px;border:1px solid var(--line);margin-top:12px}
+.t-shot{display:block;width:100%;max-width:360px;height:auto;border-radius:16px;border:1px solid var(--line);margin:12px auto 0}
+.t-note{color:#ffb547 !important}
+.t-center{text-align:center;margin-top:10px}
+.t-step>div{width:100%}
 .t-help h2{font-size:20px;margin:0 0 10px}
 </style>
 </head>
@@ -41,16 +44,15 @@
 <main class="t-main"><div class="wrap">
  <div class="kicker">Grátis · fase de testes</div>
  <h1>Teste o Kapp grátis por 30 dias</h1>
- <p class="sub">e descubra se cada corrida vale a pena.</p>
 
  <div class="t-steps">
-  <p class="t-warn">📱 Faça tudo pelo celular.</p>
   <section class="t-step">
    <div>
     <h2>Entre no grupo de testadores</h2>
-    <p>O botão abaixo leva você ao grupo. Lá, toque em <b>Participar do grupo</b>, como na imagem:</p>
+    <p>Toque no botão abaixo para ir ao grupo. Lá, toque em <b>Participar do grupo</b>, como na imagem.</p>
+    <p class="t-note">(Faça tudo pelo celular, com a sua conta Google conectada.)</p>
     <img class="t-shot" src="../assets/grupo-celular.jpg" alt="Tela do grupo no celular: toque em Participar do grupo, no topo, ou no link participe do grupo" width="720" height="914" loading="lazy">
-    <a class="btn" href="https://groups.google.com/g/testadores-kapp" target="_blank" rel="noopener">Ir para o grupo →</a>
+    <div class="t-center"><a class="btn" href="https://groups.google.com/g/testadores-kapp" target="_blank" rel="noopener">Ir para o grupo →</a></div>
    </div>
   </section>
  </div>
