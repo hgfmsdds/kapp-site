@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quero testar o Kapp - Calculadora de Corridas</title>
+<meta name="description" content="Como participar do teste do Kapp em 3 passos: entre no grupo de testadores, torne-se testador e instale pela Google Play.">
+<meta property="og:title" content="Teste o Kapp de graça">
+<meta property="og:description" content="3 passos para instalar o Kapp - Calculadora de Corridas pela Google Play.">
+<link rel="canonical" href="https://kappapps.com.br/testar/">
+<link rel="icon" href="../assets/icone.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/landing.css">
+<style>
+.t-main{padding:34px 0 56px}
+.t-main h1{font-size:clamp(30px,6vw,44px);line-height:1.12;margin:10px 0 12px}
+.t-main .sub{margin-bottom:26px}
+.t-steps{display:flex;flex-direction:column;gap:14px;max-width:680px}
+.t-step{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:20px 20px 22px;display:flex;gap:16px;align-items:flex-start}
+.t-step .n{flex:0 0 42px;width:42px;height:42px;border-radius:12px;background:rgba(61,245,138,.12);color:var(--green);display:grid;place-items:center;font-weight:700;font-size:20px}
+.t-step h2{font-size:20px;line-height:1.25;margin:6px 0 6px}
+.t-step p{margin:0 0 12px;color:var(--text2);font-size:16px}
+.t-step p:last-child{margin-bottom:0}
+.t-step .btn{padding:13px 20px;font-size:16px;margin-top:2px}
+.t-step .btn.off{background:transparent;color:var(--text2);border:1.5px dashed var(--line);box-shadow:none;pointer-events:none}
+.t-warn{border:1px solid rgba(255,181,71,.45);background:rgba(255,181,71,.08);border-radius:14px;padding:10px 14px;color:#ffd79a;font-size:15px;margin:0 0 12px}
+.t-help{max-width:680px;margin-top:26px}
+.t-help h2{font-size:20px;margin:0 0 10px}
+</style>
+</head>
+<body>
+
+<header class="nav"><div class="wrap">
+ <a href="../" style="text-decoration:none"><img src="../assets/logo-kapp.png" alt="Kapp" width="136" height="30" onerror="this.outerHTML='<span class=logo-txt>K<i>app</i></span>'"></a>
+ <nav class="links"><a href="../">Conheça o Kapp</a></nav>
+</div></header>
+
+<main class="t-main"><div class="wrap">
+ <div class="kicker">Fase de testes · grátis</div>
+ <h1>Teste o Kapp em 3 passos</h1>
+ <p class="sub">Faça pelo celular Android, na ordem abaixo. Leva uns 2 minutos.</p>
+
+ <div class="t-steps">
+  <section class="t-step">
+   <div class="n">1</div>
+   <div>
+    <h2>Entre no grupo de testadores</h2>
+    <p>Abra o grupo e toque em <b>Participar do grupo</b>. Se pedir, entre com a <b>mesma conta Google da sua Play Store</b>.</p>
+    <a class="btn" href="https://groups.google.com/g/testadores-kapp" target="_blank" rel="noopener">Entrar no grupo →</a>
+   </div>
+  </section>
+
+  <section class="t-step">
+   <div class="n">2</div>
+   <div>
+    <h2>Torne-se testador</h2>
+    <p>Depois de entrar no grupo, abra o link e toque em <b>Tornar-se testador</b>.</p>
+    <p class="t-warn" id="t-soon">O link do teste será liberado em breve. Entre no grupo agora (passo 1) e volte aqui depois.</p>
+    <a class="btn off" id="t-link" href="https://play.google.com/apps/testing/br.com.kappapps.corridas" aria-disabled="true">Quero ser testador →</a>
+   </div>
+  </section>
+
+  <section class="t-step">
+   <div class="n">3</div>
+   <div>
+    <h2>Instale o Kapp</h2>
+    <p>Na mesma página, toque em <b>Baixar na Google Play</b> e instale o <b>Kapp - Calculadora de Corridas</b>.</p>
+   </div>
+  </section>
+
+  <section class="t-step">
+   <div class="n">✓</div>
+   <div>
+    <h2>Mantenha instalado por 14 dias</h2>
+    <p>Use no dia a dia por pelo menos 14 dias. É o que a Google exige para o Kapp chegar à loja para todos.</p>
+   </div>
+  </section>
+ </div>
+
+ <div class="t-help">
+  <h2>Apareceu "não disponível"?</h2>
+  <details><summary>Confira estes pontos</summary><p>Você precisa ter entrado no grupo (passo 1) com a mesma conta Google da sua Play Store. Se tiver mais de uma conta no celular, troque para ela na Play Store. Depois de entrar no grupo, a liberação pode levar alguns minutos: espere um pouco e tente de novo.</p></details>
+  <details><summary>Dúvidas e sugestões</summary><p>Escreva para <a href="mailto:kapp.apps.brasil@gmail.com">kapp.apps.brasil@gmail.com</a>. Obrigado por ajudar a melhorar o Kapp!</p></details>
+ </div>
+</div></main>
+
+<footer><div class="wrap">
+ <span>© 2026 Kapp Apps Brasil · Kapp - Calculadora de Corridas</span>
+ <span><a href="../corridas/privacidade/">Política de privacidade</a> · <a href="mailto:kapp.apps.brasil@gmail.com">kapp.apps.brasil@gmail.com</a></span>
+</div></footer>
+<script>
+/* Quando a Google APROVAR o teste fechado, troque false por true: o botão do passo 2 passa a funcionar. */
+var TESTE_LIBERADO = false;
+if (TESTE_LIBERADO) {
+ var a = document.getElementById("t-link");
+ a.classList.remove("off"); a.removeAttribute("aria-disabled"); a.target = "_blank"; a.rel = "noopener";
+ document.getElementById("t-soon").remove();
+}
+</script>
+</body>
+</html>
