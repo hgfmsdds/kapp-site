@@ -274,6 +274,18 @@
  </div>
 </div></section>
 
+<!-- VÍDEO -->
+<section id="video" class="tight"><div class="wrap narrow">
+ <div class="center"><div class="kicker">Veja funcionando</div><h2>O Kapp explicado em vídeo</h2>
+ <p class="sub">Um passo a passo completo de cada função, do card na oferta ao controle financeiro. O vídeo tem capítulos: pule direto para o que interessa.</p></div>
+ <button class="yt" type="button" data-id="28Dl7rt50XQ" aria-label="Assistir ao vídeo de apresentação do Kapp">
+  <img src="assets/prints/inicio.webp" alt="" loading="lazy">
+  <span class="yt-play" aria-hidden="true"></span>
+  <span class="yt-cap">▶ Assistir ao vídeo</span>
+ </button>
+ <p class="yt-note">O vídeo é exibido pelo YouTube e só carrega quando você toca para assistir. <a href="https://youtu.be/28Dl7rt50XQ" target="_blank" rel="noopener">Abrir no YouTube</a></p>
+</div></section>
+
 <!-- SEGURANÇA -->
 <section class="tight"><div class="wrap">
  <div class="safe">
@@ -333,6 +345,13 @@ if (LINK_TESTAR) document.querySelectorAll(".js-testar").forEach(function(a){ a.
  }
  ["i_km","i_dias","i_rs","i_vz","i_ck"].forEach(function(id){$(id).addEventListener("input",calc)});calc();
 })();
+</script>
+<script>
+document.querySelectorAll('.yt').forEach(function(b){b.addEventListener('click',function(){
+ var f=document.createElement('iframe');
+ f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.id+'?autoplay=1&rel=0&playsinline=1';
+ f.title='Vídeo de apresentação do Kapp';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;
+ f.className='yt-frame';b.replaceWith(f);});});
 </script>
 </body>
 </html>
